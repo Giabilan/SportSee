@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --app-primary: #ff0101;
+  --app-primary-hover: #e60000;
+  --app-surface: #fbfbfb;
+  --app-text-muted: #74798c;
+  --app-chart-bar-weight: #282d30;
+  --app-chart-axis: #9b9eac;
+  --app-chart-axis-line: #d1d2d6;
+
+  --app-white: #ffffff;
+  --app-black: #000000;
+  --app-text-on-dark-muted: rgba(255, 255, 255, 0.5);
+  --app-overlay-soft: rgba(0, 0, 0, 0.1);
+
+  --app-chart-sessions-bg: #ff0000;
+  --app-chart-performance-bg: #282d37;
+
+  --app-text-heading: #20253a;
+  --app-text-emphasis: #282d37;
+  --app-shadow-score: 0 2px 4px rgba(0, 0, 0, 0.02);
+
+  --app-dashboard-nutrition-width: 24%;
+  --app-dashboard-charts-width: 76%;
+
+  --app-nutrition-calories-bg: rgba(253, 81, 129, 0.1);
+  --app-nutrition-proteine-bg: rgba(74, 184, 255, 0.1);
+  --app-nutrition-glucide-bg: rgba(249, 206, 35, 0.1);
+  --app-nutrition-lipide-bg: var(--app-nutrition-calories-bg);
+
+  --app-layout-dark: #020203;
+  --app-shadow-header: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+@theme {
+  --color-primary: var(--app-primary);
+  --color-primary-hover: var(--app-primary-hover);
+  --color-surface: var(--app-surface);
+  --color-muted: var(--app-text-muted);
+  --color-chart-sessions-bg: var(--app-chart-sessions-bg);
+  --color-chart-dark: var(--app-chart-performance-bg);
+
+  --color-heading: var(--app-text-heading);
+  --color-emphasis: var(--app-text-emphasis);
+  --shadow-score: var(--app-shadow-score);
+
+  --color-layout-dark: var(--app-layout-dark);
+  --shadow-header: var(--app-shadow-header);
+}
+
+@layer base {
+  :root {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+  }
+}
